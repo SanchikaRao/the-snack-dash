@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Snack Dash - Account Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;500;700&display=swap">
+    <style>
+        .auth-container { display: flex; justify-content: center; gap: 40px; flex-wrap: wrap; margin-top: 30px; }
+        .auth-box { background: white; padding: 30px; border-radius: 8px; border: 1px solid #ddd; width: 380px; text-align: left; box-shadow: 6px 15px rgba(0, 0, 0, 0.25); }
+        .auth-box form { display: flex; flex-direction: column; }
+        .auth-box label { margin-top: 15px; font-weight: bold; }
+        .auth-box input { padding: 10px; margin-top: 5px; border: 1px solid #ccc; border-radius: 6px; font-size: 1em; }
+        .error-msg { color: #DC143C; font-size: 0.85em; margin-top: 4px; font-weight: 500; min-height: 1.2em; }
+        .status-msg { font-weight: bold; margin-top: 15px; text-align: center; font-size: 1.05em; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <h1 class="logo">The Snack Dash <span style="font-size: 0.6em; font-weight: normal;">(Indo-Chinese)</span></h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="index.html#reservations">Reserve</a></li>
+                    <li><a href="login.html" class="cta-btn">Login / Sign-Up</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="content-section">
+        <h2>Welcome Back!</h2>
+        <p>Log in or create a brand new account to unlock loyalty dining perks.</p>
+
+        <div class="auth-container">
+            <div class="auth-box">
+                <h3 style="font-family: 'Playfair Display', serif; color: #800080; margin-top: 0;">New User? Sign Up!</h3>
+                <form id="signup-form">
+                    <label for="signup-name">Name:</label>
+                    <input type="text" id="signup-name">
+                    <div id="error-name" class="error-msg"></div>
+
+                    <label for="signup-email">Email:</label>
+                    <input type="email" id="signup-email">
+                    <div id="error-email" class="error-msg"></div>
+
+                    <label for="signup-password">Password:</label>
+                    <input type="password" id="signup-password">
+                    <div id="error-password" class="error-msg"></div>
+
+                    <button type="submit" class="btn">Create Account</button>
+                </form>
+                <div id="signup-status" class="status-msg"></div>
+            </div>
+
+            <div class="auth-box">
+                <h3 style="font-family: 'Playfair Display', serif; color: #800080; margin-top: 0;">Existing Member? Login</h3>
+                <form id="login-form">
+                    <label for="login-email">Email:</label>
+                    <input type="email" id="login-email" required>
+                    
+                    <label for="login-password">Password:</label>
+                    <input type="password" id="login-password" required>
+
+                    <button type="submit" class="btn" style="margin-top: 35px;">Login</button>
+                </form>
+                <div id="login-status" class="status-msg"></div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 The Snack Dash | 123 Silver Street Lane, Ghaziabad | (555) 123-4567</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

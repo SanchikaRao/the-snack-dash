@@ -1,0 +1,247 @@
+/* Custom Reset & General Styles */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #F8F9FA;
+    color: #333;
+}
+
+h1, h2 {
+    font-family: 'Playfair Display', serif;
+    color: #800080; /* Core Theme Purple */
+}
+
+/* Master Navigation Bar Alignment Configurations */
+header {
+    background-color: #9932CC; /* Vibrant Purple Navbar Background */
+    color: white;
+    padding: 15px 50px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    margin: 0;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8em;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex; /* Horizontal row item alignment layout check */
+    align-items: center;
+}
+
+nav ul li {
+    margin-left: 25px; /* Creates inline horizontal spacer definitions */
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #FFD700; /* Yellow/Gold text accent glow on hover */
+}
+
+/* Action Orange Top Navigation Button */
+.cta-btn {
+    background-color: #FF8C00;
+    color: white !important;
+    padding: 8px 18px;
+    border-radius: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    font-weight: bold;
+}
+
+.cta-btn:hover {
+    background-color: #FF7F50; /* Changes to clear Coral shade on mouse hover */
+}
+
+/* Universal Red Button Layout Definitions */
+.btn {
+    display: inline-block;
+    background-color: #DC143C; /* Crimson Red Signature Theme Color */
+    color: white !important;
+    padding: 12px 28px;
+    text-decoration: none;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 1em;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn:hover {
+    background-color: #822222; /* Dark Firebrick deep-red shade on hover */
+    transform: translateY(-2px); /* Lifts the button slightly */
+}
+
+/* Hero Frame Configurations */
+.hero-section {
+    background: linear-gradient(rgba(128, 0, 128, 0.7), rgba(0, 0, 0, 0.6)), url('images/restaurant_interior.jpg') no-repeat center center/cover;
+    height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8);
+    text-align: center;
+}
+
+.hero-content h2 {
+    color: white;
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 1.3em;
+    margin-bottom: 20px;
+}
+
+/* Structural Page Core Block Formatting */
+.content-section {
+    padding: 60px 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.content-section h2 {
+    font-size: 2.5em;
+    margin-bottom: 5px;
+}
+
+.content-section h3 {
+    font-size: 1.8em;
+    color: #444;
+    margin-top: 40px;
+    border-bottom: 2px solid #9932CC;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* Floating Grid Menu Card Structural Styling Box Fixes */
+.menu-items {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /* Automatically wraps items into neat columns */
+    margin: 30px auto;
+    max-width: 950px;
+}
+
+.menu-item {
+    background-color: white;
+    border: 1px solid #ddd;
+    margin: 15px;
+    width: 420px;
+    box-shadow: 6px 15px rgba(0, 0, 0, 0.25); /* Floating card layout heavy-shadow look */
+    text-align: left;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+/* FIXED selector: Food layout images will render FULL and scale naturally */
+.menu-image img {
+    width: 100%;
+    height: auto;           /* Removes rigid cropping boundaries */
+    object-fit: initial;    /* Displays image completely inside box limits */
+}
+
+.menu-content {
+    padding: 20px;
+}
+
+.menu-content h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.3em;
+    border-bottom: none;
+    padding-bottom: 0;
+    color: #800080;
+}
+
+.menu-content p {
+    margin: 0;
+    color: #555;
+    line-height: 1.4;
+}
+
+/* Forms Styling */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: 30px auto;
+    text-align: left;
+}
+
+form label {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #444;
+}
+
+form input, form textarea {
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1em;
+}
+
+/* Dynamic Testimonial Display Layout Structures */
+#review-list {
+    margin: 30px auto;
+    max-width: 600px;
+}
+
+.review-card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 5px solid #9932CC;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.review-text {
+    font-style: italic;
+    font-size: 1.1em;
+    margin: 0 0 10px 0;
+}
+
+.review-author {
+    font-weight: bold;
+    color: #555;
+    margin: 0;
+    text-align: right;
+}
+
+/* Global Footer Layout elements */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 60px;
+    font-size: 0.95em;
+}
